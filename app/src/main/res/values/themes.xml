@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовый темный фон -->
+    <style name="Theme.GoodFood" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Основной цвет фона -->
+        <item name="android:windowBackground">@color/white</item>
+        <!-- Для API 21+ -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
